@@ -1,0 +1,2912 @@
+{
+ "meta": {
+  "generated": "",
+  "sizes": [
+   6,
+   9,
+   12,
+   24,
+   36,
+   48
+  ],
+  "method": "OKLCh 色相分族 + 族内明度阶梯取样 + 底/主/辅/点/墨角色名额；同类别下小套严格包含于大套",
+  "roles": {
+   "底": "底色",
+   "主": "主色",
+   "辅": "辅色",
+   "点": "点缀",
+   "墨": "墨色"
+  }
+ },
+ "categories": {
+  "cn": {
+   "label": "中国色",
+   "note": "月白为纸、靛青立骨、石绿与竹绿铺陈青翠、藤黄提暖、朱红点睛、钢蓝收墨；冷色同族渐变，暖色互补破局。",
+   "palettes": {
+    "6": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "靛青",
+      "hex": "#1661AB",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "藤黄",
+      "hex": "#FFD111",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "钢蓝",
+      "hex": "#0F1423",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     }
+    ],
+    "9": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "靛青",
+      "hex": "#1661AB",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "羽扇豆蓝",
+      "hex": "#619AC3",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "翠蓝",
+      "hex": "#1E9EB3",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "竹绿",
+      "hex": "#1BA784",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "藤黄",
+      "hex": "#FFD111",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "钢蓝",
+      "hex": "#0F1423",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     }
+    ],
+    "12": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "靛青",
+      "hex": "#1661AB",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "羽扇豆蓝",
+      "hex": "#619AC3",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "翠蓝",
+      "hex": "#1E9EB3",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "竹绿",
+      "hex": "#1BA784",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "海王绿",
+      "hex": "#248067",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "藤黄",
+      "hex": "#FFD111",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "新禾绿",
+      "hex": "#D2B116",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "鹤顶红",
+      "hex": "#D42517",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "钢蓝",
+      "hex": "#0F1423",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     }
+    ],
+    "24": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "珍珠灰",
+      "hex": "#E4DFD7",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "靛青",
+      "hex": "#1661AB",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "羽扇豆蓝",
+      "hex": "#619AC3",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "鷃蓝",
+      "hex": "#144A74",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "翠蓝",
+      "hex": "#1E9EB3",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "清水蓝",
+      "hex": "#93D5DC",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "竹绿",
+      "hex": "#1BA784",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "海王绿",
+      "hex": "#248067",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "粉绿",
+      "hex": "#83CBAC",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "藤黄",
+      "hex": "#FFD111",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "新禾绿",
+      "hex": "#D2B116",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "枯绿",
+      "hex": "#B78D12",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "淡茧黄",
+      "hex": "#F9D770",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "蒿黄",
+      "hex": "#DFC243",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "青莲",
+      "hex": "#8B2671",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "鹤顶红",
+      "hex": "#D42517",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "覆盆子红",
+      "hex": "#AC1F18",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "草莓红",
+      "hex": "#EF6F48",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "钢蓝",
+      "hex": "#0F1423",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     },
+     {
+      "name": "灰蓝",
+      "hex": "#21373D",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     },
+     {
+      "name": "古鼎灰",
+      "hex": "#36292F",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     }
+    ],
+    "36": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "珍珠灰",
+      "hex": "#E4DFD7",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "远山紫",
+      "hex": "#CCCCD6",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "靛青",
+      "hex": "#1661AB",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "羽扇豆蓝",
+      "hex": "#619AC3",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "鷃蓝",
+      "hex": "#144A74",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "品蓝",
+      "hex": "#2B73AF",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "宝石蓝",
+      "hex": "#2486B9",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "翠蓝",
+      "hex": "#1E9EB3",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "清水蓝",
+      "hex": "#93D5DC",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "蔚蓝",
+      "hex": "#29B7CB",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "竹绿",
+      "hex": "#1BA784",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "海王绿",
+      "hex": "#248067",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "粉绿",
+      "hex": "#83CBAC",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "荷叶绿",
+      "hex": "#1A6840",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "青矾绿",
+      "hex": "#2C9678",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "藤黄",
+      "hex": "#FFD111",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "新禾绿",
+      "hex": "#D2B116",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "枯绿",
+      "hex": "#B78D12",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "淡茧黄",
+      "hex": "#F9D770",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "蒿黄",
+      "hex": "#DFC243",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "碧螺春绿",
+      "hex": "#867018",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "淡灰绿",
+      "hex": "#AD9E5F",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "青莲",
+      "hex": "#8B2671",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "豆蔻紫",
+      "hex": "#AD6598",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "鹤顶红",
+      "hex": "#D42517",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "覆盆子红",
+      "hex": "#AC1F18",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "草莓红",
+      "hex": "#EF6F48",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "瓜瓤红",
+      "hex": "#F68C60",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "赭石",
+      "hex": "#862617",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "秋海棠红",
+      "hex": "#EC2B24",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "钢蓝",
+      "hex": "#0F1423",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     },
+     {
+      "name": "灰蓝",
+      "hex": "#21373D",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     },
+     {
+      "name": "古鼎灰",
+      "hex": "#36292F",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     }
+    ],
+    "48": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "珍珠灰",
+      "hex": "#E4DFD7",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "远山紫",
+      "hex": "#CCCCD6",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "星灰",
+      "hex": "#B2BBBE",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "靛青",
+      "hex": "#1661AB",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "羽扇豆蓝",
+      "hex": "#619AC3",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "鷃蓝",
+      "hex": "#144A74",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "品蓝",
+      "hex": "#2B73AF",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "宝石蓝",
+      "hex": "#2486B9",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "蝶翅蓝",
+      "hex": "#4E7CA1",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "翠蓝",
+      "hex": "#1E9EB3",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "清水蓝",
+      "hex": "#93D5DC",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "蔚蓝",
+      "hex": "#29B7CB",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "闪蓝",
+      "hex": "#7CABB1",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "蜻蜓蓝",
+      "hex": "#3B818C",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "竹绿",
+      "hex": "#1BA784",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "海王绿",
+      "hex": "#248067",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "粉绿",
+      "hex": "#83CBAC",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "荷叶绿",
+      "hex": "#1A6840",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "青矾绿",
+      "hex": "#2C9678",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "田园绿",
+      "hex": "#68B88E",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "梧枝绿",
+      "hex": "#69A794",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "宫殿绿",
+      "hex": "#20894D",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "藤黄",
+      "hex": "#FFD111",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "新禾绿",
+      "hex": "#D2B116",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "枯绿",
+      "hex": "#B78D12",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "淡茧黄",
+      "hex": "#F9D770",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "蒿黄",
+      "hex": "#DFC243",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "碧螺春绿",
+      "hex": "#867018",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "淡灰绿",
+      "hex": "#AD9E5F",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "杏仁黄",
+      "hex": "#F7E8AA",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "橄榄绿",
+      "hex": "#5E5314",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "青莲",
+      "hex": "#8B2671",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "豆蔻紫",
+      "hex": "#AD6598",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "牵牛紫",
+      "hex": "#681752",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "菱锰红",
+      "hex": "#D276A3",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "鹤顶红",
+      "hex": "#D42517",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "覆盆子红",
+      "hex": "#AC1F18",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "草莓红",
+      "hex": "#EF6F48",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "瓜瓤红",
+      "hex": "#F68C60",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "赭石",
+      "hex": "#862617",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "秋海棠红",
+      "hex": "#EC2B24",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "淡罂粟红",
+      "hex": "#EEA08C",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "钢蓝",
+      "hex": "#0F1423",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     },
+     {
+      "name": "灰蓝",
+      "hex": "#21373D",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     },
+     {
+      "name": "古鼎灰",
+      "hex": "#36292F",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     }
+    ]
+   }
+  },
+  "jp": {
+   "label": "日本传统色",
+   "note": "胡粉作底、瑠璃立骨、若竹与浅葱铺青绿、山吹提暖、紅作一点、墨色收束；蓝绿同调，绯红破色。",
+   "palettes": {
+    "6": [
+     {
+      "name": "胡粉",
+      "hex": "#FFFFFB",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "紅",
+      "hex": "#CB1B45",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     }
+    ],
+    "9": [
+     {
+      "name": "胡粉",
+      "hex": "#FFFFFB",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "群青",
+      "hex": "#51A8DD",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "緑",
+      "hex": "#227D51",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "紅",
+      "hex": "#CB1B45",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "燕脂",
+      "hex": "#9F353A",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     }
+    ],
+    "12": [
+     {
+      "name": "胡粉",
+      "hex": "#FFFFFB",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "群青",
+      "hex": "#51A8DD",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "浅葱",
+      "hex": "#33A6B8",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "緑",
+      "hex": "#227D51",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹茶",
+      "hex": "#D19826",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "紅",
+      "hex": "#CB1B45",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "燕脂",
+      "hex": "#9F353A",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "猩猩緋",
+      "hex": "#E83015",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     }
+    ],
+    "24": [
+     {
+      "name": "胡粉",
+      "hex": "#FFFFFB",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "白鼠",
+      "hex": "#BDC0BA",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "灰桜",
+      "hex": "#D7C4BB",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "群青",
+      "hex": "#51A8DD",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "紺青",
+      "hex": "#113285",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "紅碧",
+      "hex": "#7B90D2",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "浅葱",
+      "hex": "#33A6B8",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "藍",
+      "hex": "#0D5661",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "緑",
+      "hex": "#227D51",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "白緑",
+      "hex": "#A8D8B9",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹茶",
+      "hex": "#D19826",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "狐",
+      "hex": "#9B6E23",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "浅黄",
+      "hex": "#FAD689",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "菖蒲",
+      "hex": "#6F3381",
+      "role": "辅",
+      "family": "purple",
+      "origin": "jp"
+     },
+     {
+      "name": "紅",
+      "hex": "#CB1B45",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "燕脂",
+      "hex": "#9F353A",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "猩猩緋",
+      "hex": "#E83015",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "鉛丹",
+      "hex": "#D75455",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "甚三紅",
+      "hex": "#EB7A77",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     },
+     {
+      "name": "檳榔子染",
+      "hex": "#3A3226",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     }
+    ],
+    "36": [
+     {
+      "name": "胡粉",
+      "hex": "#FFFFFB",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "白鼠",
+      "hex": "#BDC0BA",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "灰桜",
+      "hex": "#D7C4BB",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "群青",
+      "hex": "#51A8DD",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "紺青",
+      "hex": "#113285",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "紅碧",
+      "hex": "#7B90D2",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "千草",
+      "hex": "#3A8FB7",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "浅葱",
+      "hex": "#33A6B8",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "藍",
+      "hex": "#0D5661",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "白群",
+      "hex": "#78C2C4",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "緑",
+      "hex": "#227D51",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "白緑",
+      "hex": "#A8D8B9",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "木賊",
+      "hex": "#2D6D4B",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹茶",
+      "hex": "#D19826",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "狐",
+      "hex": "#9B6E23",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "浅黄",
+      "hex": "#FAD689",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "薄香",
+      "hex": "#EBB471",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "丁子染",
+      "hex": "#B07736",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "金茶",
+      "hex": "#C7802D",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "菖蒲",
+      "hex": "#6F3381",
+      "role": "辅",
+      "family": "purple",
+      "origin": "jp"
+     },
+     {
+      "name": "半",
+      "hex": "#986DB2",
+      "role": "辅",
+      "family": "purple",
+      "origin": "jp"
+     },
+     {
+      "name": "紅",
+      "hex": "#CB1B45",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "燕脂",
+      "hex": "#9F353A",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "猩猩緋",
+      "hex": "#E83015",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "鉛丹",
+      "hex": "#D75455",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "甚三紅",
+      "hex": "#EB7A77",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "苺",
+      "hex": "#B5495B",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "躑躅",
+      "hex": "#E03C8A",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "紅梅",
+      "hex": "#E16B8C",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "長春",
+      "hex": "#BF6766",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     },
+     {
+      "name": "檳榔子染",
+      "hex": "#3A3226",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     },
+     {
+      "name": "紫紺",
+      "hex": "#3C2F41",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     }
+    ],
+    "48": [
+     {
+      "name": "胡粉",
+      "hex": "#FFFFFB",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "白鼠",
+      "hex": "#BDC0BA",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "灰桜",
+      "hex": "#D7C4BB",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "群青",
+      "hex": "#51A8DD",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "紺青",
+      "hex": "#113285",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "紅碧",
+      "hex": "#7B90D2",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "千草",
+      "hex": "#3A8FB7",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "勿忘草",
+      "hex": "#7DB9DE",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "瑠璃紺",
+      "hex": "#0B346E",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "浅葱",
+      "hex": "#33A6B8",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "藍",
+      "hex": "#0D5661",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "白群",
+      "hex": "#78C2C4",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "錆御納戸",
+      "hex": "#336774",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "錆浅葱",
+      "hex": "#6699A1",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "緑",
+      "hex": "#227D51",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "白緑",
+      "hex": "#A8D8B9",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "木賊",
+      "hex": "#2D6D4B",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "緑青",
+      "hex": "#24936E",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "薄青",
+      "hex": "#91B493",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "藍海松茶",
+      "hex": "#0F4C3A",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹茶",
+      "hex": "#D19826",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "狐",
+      "hex": "#9B6E23",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "浅黄",
+      "hex": "#FAD689",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "薄香",
+      "hex": "#EBB471",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "丁子染",
+      "hex": "#B07736",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "金茶",
+      "hex": "#C7802D",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "黄朽葉",
+      "hex": "#D9AB42",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "菖蒲",
+      "hex": "#6F3381",
+      "role": "辅",
+      "family": "purple",
+      "origin": "jp"
+     },
+     {
+      "name": "半",
+      "hex": "#986DB2",
+      "role": "辅",
+      "family": "purple",
+      "origin": "jp"
+     },
+     {
+      "name": "深紫",
+      "hex": "#4A225D",
+      "role": "辅",
+      "family": "purple",
+      "origin": "jp"
+     },
+     {
+      "name": "紅藤",
+      "hex": "#B481BB",
+      "role": "辅",
+      "family": "purple",
+      "origin": "jp"
+     },
+     {
+      "name": "紅",
+      "hex": "#CB1B45",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "燕脂",
+      "hex": "#9F353A",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "猩猩緋",
+      "hex": "#E83015",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "鉛丹",
+      "hex": "#D75455",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "甚三紅",
+      "hex": "#EB7A77",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "苺",
+      "hex": "#B5495B",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "躑躅",
+      "hex": "#E03C8A",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "紅梅",
+      "hex": "#E16B8C",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "長春",
+      "hex": "#BF6766",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "深緋",
+      "hex": "#86473F",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "鴇",
+      "hex": "#EEA9A9",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     },
+     {
+      "name": "檳榔子染",
+      "hex": "#3A3226",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     },
+     {
+      "name": "紫紺",
+      "hex": "#3C2F41",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     }
+    ]
+   }
+  },
+  "all": {
+   "label": "中日合璧",
+   "note": "取两国经典色合为一炉：月白（中）为底、瑠璃（日）立骨、石绿（中）与若竹（日）接青绿、山吹（日）提暖、朱红（中）点睛、墨（日）收束。",
+   "palettes": {
+    "6": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     }
+    ],
+    "9": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "群青",
+      "hex": "#51A8DD",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "青碧",
+      "hex": "#268785",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     }
+    ],
+    "12": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "群青",
+      "hex": "#51A8DD",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "青碧",
+      "hex": "#268785",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "緑",
+      "hex": "#227D51",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "风帆黄",
+      "hex": "#DC9123",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "鹤顶红",
+      "hex": "#D42517",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     }
+    ],
+    "24": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "珍珠灰",
+      "hex": "#E4DFD7",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "群青",
+      "hex": "#51A8DD",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "紺青",
+      "hex": "#113285",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "青碧",
+      "hex": "#268785",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "瓶覗",
+      "hex": "#A5DEE4",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "緑",
+      "hex": "#227D51",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "白緑",
+      "hex": "#A8D8B9",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "风帆黄",
+      "hex": "#DC9123",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "黄唐茶",
+      "hex": "#C18A26",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "雅梨黄",
+      "hex": "#FBC82F",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "肉色",
+      "hex": "#F7C173",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "青莲",
+      "hex": "#8B2671",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "鹤顶红",
+      "hex": "#D42517",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "覆盆子红",
+      "hex": "#AC1F18",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "草莓红",
+      "hex": "#EF6F48",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     },
+     {
+      "name": "长石灰",
+      "hex": "#363433",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     },
+     {
+      "name": "野葡萄紫",
+      "hex": "#302F4B",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     }
+    ],
+    "36": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "珍珠灰",
+      "hex": "#E4DFD7",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "远山紫",
+      "hex": "#CCCCD6",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "群青",
+      "hex": "#51A8DD",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "紺青",
+      "hex": "#113285",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "景泰蓝",
+      "hex": "#2775B6",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "鷃蓝",
+      "hex": "#144A74",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "青碧",
+      "hex": "#268785",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "瓶覗",
+      "hex": "#A5DEE4",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "御召茶",
+      "hex": "#376B6D",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "青磁",
+      "hex": "#69B0AC",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "緑",
+      "hex": "#227D51",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "白緑",
+      "hex": "#A8D8B9",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "荷叶绿",
+      "hex": "#1A6840",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "葱绿",
+      "hex": "#40A070",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "风帆黄",
+      "hex": "#DC9123",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "黄唐茶",
+      "hex": "#C18A26",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "雅梨黄",
+      "hex": "#FBC82F",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "肉色",
+      "hex": "#F7C173",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "蜴蜊绿",
+      "hex": "#835E1D",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "青莲",
+      "hex": "#8B2671",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "豆蔻紫",
+      "hex": "#AD6598",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "鹤顶红",
+      "hex": "#D42517",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "覆盆子红",
+      "hex": "#AC1F18",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "草莓红",
+      "hex": "#EF6F48",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "洗朱",
+      "hex": "#FB966E",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "赭石",
+      "hex": "#862617",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "緋",
+      "hex": "#CC543A",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     },
+     {
+      "name": "长石灰",
+      "hex": "#363433",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     },
+     {
+      "name": "野葡萄紫",
+      "hex": "#302F4B",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     }
+    ],
+    "48": [
+     {
+      "name": "月白",
+      "hex": "#EEF7F2",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "珍珠灰",
+      "hex": "#E4DFD7",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "远山紫",
+      "hex": "#CCCCD6",
+      "role": "底",
+      "family": "base",
+      "origin": "cn"
+     },
+     {
+      "name": "白鼠",
+      "hex": "#BDC0BA",
+      "role": "底",
+      "family": "base",
+      "origin": "jp"
+     },
+     {
+      "name": "瑠璃",
+      "hex": "#005CAF",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "群青",
+      "hex": "#51A8DD",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "紺青",
+      "hex": "#113285",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "景泰蓝",
+      "hex": "#2775B6",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "鷃蓝",
+      "hex": "#144A74",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "勿忘草",
+      "hex": "#7DB9DE",
+      "role": "主",
+      "family": "blue",
+      "origin": "jp"
+     },
+     {
+      "name": "宝石蓝",
+      "hex": "#2486B9",
+      "role": "主",
+      "family": "blue",
+      "origin": "cn"
+     },
+     {
+      "name": "石绿",
+      "hex": "#57C3C2",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "青碧",
+      "hex": "#268785",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "瓶覗",
+      "hex": "#A5DEE4",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "御召茶",
+      "hex": "#376B6D",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "青磁",
+      "hex": "#69B0AC",
+      "role": "辅",
+      "family": "teal",
+      "origin": "jp"
+     },
+     {
+      "name": "蔚蓝",
+      "hex": "#29B7CB",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "美蝶绿",
+      "hex": "#12AA9C",
+      "role": "辅",
+      "family": "teal",
+      "origin": "cn"
+     },
+     {
+      "name": "若竹",
+      "hex": "#5DAC81",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "緑",
+      "hex": "#227D51",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "白緑",
+      "hex": "#A8D8B9",
+      "role": "辅",
+      "family": "green",
+      "origin": "jp"
+     },
+     {
+      "name": "荷叶绿",
+      "hex": "#1A6840",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "葱绿",
+      "hex": "#40A070",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "粉绿",
+      "hex": "#83CBAC",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "毛绿",
+      "hex": "#66C18C",
+      "role": "辅",
+      "family": "green",
+      "origin": "cn"
+     },
+     {
+      "name": "山吹",
+      "hex": "#FFB11B",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "风帆黄",
+      "hex": "#DC9123",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "黄唐茶",
+      "hex": "#C18A26",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "雅梨黄",
+      "hex": "#FBC82F",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "肉色",
+      "hex": "#F7C173",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "蜴蜊绿",
+      "hex": "#835E1D",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "凋叶棕",
+      "hex": "#E7A23F",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "cn"
+     },
+     {
+      "name": "白橡",
+      "hex": "#DCB879",
+      "role": "辅",
+      "family": "yellow",
+      "origin": "jp"
+     },
+     {
+      "name": "青莲",
+      "hex": "#8B2671",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "豆蔻紫",
+      "hex": "#AD6598",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "牵牛紫",
+      "hex": "#681752",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "菱锰红",
+      "hex": "#D276A3",
+      "role": "辅",
+      "family": "purple",
+      "origin": "cn"
+     },
+     {
+      "name": "朱红",
+      "hex": "#ED5126",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "鹤顶红",
+      "hex": "#D42517",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "覆盆子红",
+      "hex": "#AC1F18",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "草莓红",
+      "hex": "#EF6F48",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "洗朱",
+      "hex": "#FB966E",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "赭石",
+      "hex": "#862617",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "緋",
+      "hex": "#CC543A",
+      "role": "点",
+      "family": "red",
+      "origin": "jp"
+     },
+     {
+      "name": "颊红",
+      "hex": "#EEAA9C",
+      "role": "点",
+      "family": "red",
+      "origin": "cn"
+     },
+     {
+      "name": "墨",
+      "hex": "#1C1C1C",
+      "role": "墨",
+      "family": "ink",
+      "origin": "jp"
+     },
+     {
+      "name": "长石灰",
+      "hex": "#363433",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     },
+     {
+      "name": "野葡萄紫",
+      "hex": "#302F4B",
+      "role": "墨",
+      "family": "ink",
+      "origin": "cn"
+     }
+    ]
+   }
+  }
+ }
+}
